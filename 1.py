@@ -1,3 +1,3 @@
-# comments only 3 dec 
-# added comnets 
-# ADEEEEEEEEEEEEEEEEEEEEEEEEE LINES 
+# f = open("one.txt" , "r")
+
+f = open(r"C:\Users\Com Plus\Documents\one.txt", "w") 
