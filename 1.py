@@ -1,9 +1,6 @@
 
-f = open("one.txt" , "a")
+# open a file in a,w mode , but this files dontno exist 
 
-line1 = f.write(" the end")
+f = open("two.txt" , "a")
 
 f.close()
-
-# text  data is now
-#Prih roshni here , the fucking Ml engineer for robotis on the way  this is me 
