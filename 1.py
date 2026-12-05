@@ -3,7 +3,7 @@
 
 f = open("three.txt" , "w")
 
-# writing on file 
+
 
 
 f.close()
