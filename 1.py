@@ -1,10 +1,7 @@
 
-# open a file in a,w mode , but this files dontno exist 
+f = open("one.txt" , "a")
 
-f = open("three.txt" , "w")
-
-
-# cmnt added 
+line1 = f.write("\n the end")
 
 f.close()
 
