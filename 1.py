@@ -1,7 +1,10 @@
 
-f = open("one.txt" , "r+")
+f = open("one.txt" , "w+")
 
-f.write("ABC")
+
+
+
 
 f.close()
 
+#output = Roshni
