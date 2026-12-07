@@ -1,7 +1,7 @@
 
-f = open("one.txt" , "a")
+f = open("five.txt" , "a")
 
-line1 = f.write("\n the end")
+
 
 f.close()
 
