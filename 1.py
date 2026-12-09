@@ -1,10 +1,8 @@
 
-f = open("one.txt" , "w+")
+f = open("style.css." , "a+")
 
-
-
-
+#line1 = f.write("Zubiar")
 
 f.close()
 
-#output = Roshni
+#output = nothing al ldata is empty now 
