@@ -1,8 +1,8 @@
 
-f = open("style.css." , "a+")
+f = open("one.txt", "r")
 
-#line1 = f.write("Zubiar")
+data = f.readline()
+
+print(data)
 
 f.close()
-
-#output = nothing al ldata is empty now 
