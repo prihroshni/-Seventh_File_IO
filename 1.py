@@ -1,8 +1,4 @@
 
-f = open("one.txt", "r")
-
-data = f.readline()
-
-print(data)
-
-f.close()
+with open("one.txt" , "r") as f:
+	data = f.read()
+	print(data)
