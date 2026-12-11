@@ -1,3 +1,3 @@
 import os
 
-os.remove("index.html")
+os.remove("index.html") 
