@@ -5,7 +5,8 @@ with open("praactice.text" , "w") as f:
 
 with open("praactice.text" , "r") as f:
 	data = f.read()
-	print(data)
+	new_data = data.replace("engineer" , "ML enginner ")
+	print(new_data)
 
 
 
