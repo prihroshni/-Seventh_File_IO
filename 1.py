@@ -1,4 +1,8 @@
-# with open()
+with open("praactice.text" , "w") as f:
+	f.write("I am Roshni, \nI am machine learning engineer \nI am 24")
+	f.write("\nTo the moon and back i am Engineer here")
+
+
 
 
 
@@ -13,5 +17,5 @@
 # f.close()
 
 
-import os 
-os.remove("practice.txt")
+# import os 
+# os.remove("practice.txt")
