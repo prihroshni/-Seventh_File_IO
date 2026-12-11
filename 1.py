@@ -1,15 +1,28 @@
-
-
 #--------------------  replacing word engineer with ml enginner 
-# all file data first get printed then its changes in file 
+
+with open("praactice.text" , "w") as f:
+	data = f.write("I am engineer and roshni the engineer is on the way\nI am also engineer\nAnd great Enginenr")
 
 with open("praactice.text" , "r") as f:
 	data = f.read()
 	print(data)
 
-with open("praactice.text" , "w+") as f:
-	data = f.write("I am Engineer")
-	print(data)
+
+
+
+
+
+
+#--------------------  replacing word engineer with ml enginner 
+# all file data first get printed then its changes in file 
+
+# with open("praactice.text" , "r") as f:
+# 	data = f.read()
+# 	print(data)
+
+# with open("praactice.text" , "w+") as f:
+# 	data = f.write("I am Engineer")
+# 	print(data)
 
 
 
