@@ -1,3 +1,3 @@
-import os
+f = open("practice.py" , "w")
 
-os.remove("index.html") 
+f.close()
