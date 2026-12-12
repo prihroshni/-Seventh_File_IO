@@ -1,7 +1,10 @@
 #--------------------  search for word enigineer in file 
 
 
-
+with open("praactice.text" , "r") as f:
+	data = f.read()
+	new_data = data.find("engineer")
+	print(new_data)
 
 
 
