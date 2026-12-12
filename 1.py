@@ -1,12 +1,24 @@
+#--------------------  search for word enigineer in file 
+
+
+
+
+
+
+
+
+
+
+
 #--------------------  replacing word engineer with ml enginner 
 
-with open("praactice.text" , "w") as f:
-	data = f.write("I am engineer and roshni the engineer is on the way\nI am also engineer\nAnd great Enginenr")
+# with open("praactice.text" , "w") as f:
+# 	data = f.write("I am engineer and roshni the engineer is on the way\nI am also engineer\nAnd great Enginenr")
 
-with open("praactice.text" , "r") as f:
-	data = f.read()
-	new_data = data.replace("engineer" , "ML enginner ")
-	print(new_data)
+# with open("praactice.text" , "r") as f:
+# 	data = f.read()
+# 	new_data = data.replace("engineer" , "ML enginner ")
+# 	print(new_data)
 
 
 
