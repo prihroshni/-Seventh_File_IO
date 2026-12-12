@@ -1,10 +1,14 @@
 #--------------------  search for word enigineer in file 
 
-
+word = "engineer"
 with open("praactice.text" , "r") as f:
 	data = f.read()
-	new_data = data.find("engineer")
+	new_data = data.count("engineer")
 	print(new_data)
+	# if(data.find(word) != -1):
+	#     print("found")
+	# else:
+	#   	print("not found")
 
 
 
