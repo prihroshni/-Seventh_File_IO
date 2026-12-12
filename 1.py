@@ -1,14 +1,42 @@
+# --------------making code in funcation 
+
+def check_for_word():
+	a = "engineer"
+	with open("praactice.text" , "r") as f:
+		data = f.read()
+		if(data.find(a) != -1):
+			print("found")
+		else:
+			print("not found")
+
+check_for_word()
+
+
+
+
+
+
+
+
+#find how many times there is engineer written 
+# word = "engineer"
+# with open("praactice.text" , "r") as f:
+# 	data = f.read()
+# 	new_data = data.count("engineer")
+# 	print(new_data)
+
+
+
 #--------------------  search for word enigineer in file 
 
-word = "engineer"
-with open("praactice.text" , "r") as f:
-	data = f.read()
-	new_data = data.count("engineer")
-	print(new_data)
-	# if(data.find(word) != -1):
-	#     print("found")
-	# else:
-	#   	print("not found")
+#find how many times there is engineer written 
+# word = "engineer"
+# with open("praactice.text" , "r") as f:
+# 	data = f.read()
+# 	if(data.find(word) != -1):
+# 	    print("found")
+# 	else:
+# 	  	print("not found")
 
 
 
