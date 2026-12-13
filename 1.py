@@ -1,15 +1,30 @@
+# --------------------------------- finding word in x number of line 
+
+
+def check_word():
+	a = "way"
+	with open("praactice.text" , "r" ) as f:
+		data = f.read()
+
+
+
+
+
+
+
+
 # --------------making code in funcation 
 
-def check_for_word():
-	a = "engineer"
-	with open("praactice.text" , "r") as f:
-		data = f.read()
-		if(data.find(a) != -1):
-			print("found")
-		else:
-			print("not found")
+# def check_for_word():
+# 	a = "engineer"
+# 	with open("praactice.text" , "r") as f:
+# 		data = f.read()
+# 		if(data.find(a) != -1):
+# 			print("found")
+# 		else:
+# 			print("not found")
 
-check_for_word()
+# check_for_word()
 
 
 
