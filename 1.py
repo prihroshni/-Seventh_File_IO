@@ -1,17 +1,17 @@
 # --------------------------------- finding word in x number of line 
 
 
-def check_word():
-	a = "way"
-	with open("praactice.text" , "r" ) as f:
-		data = f.read()
-		if(data.find(a) != -1):
-			print("found on line")
-		else:
-			print("not found")
+# def check_word():
+# 	a = "way"
+# 	with open("praactice.text" , "r" ) as f:
+# 		data = f.read()
+# 		if(data.find(a) != -1):
+# 			print("found on line")
+# 		else:
+# 			print("not found")
 
 
-check_word()
+# check_word()
 
 
 
