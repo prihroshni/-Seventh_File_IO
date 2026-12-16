@@ -1,18 +1,30 @@
 
 # --------------------------------- file containing numbers seperated by commmas , print  count of even numbers  
 
-# def check_even():
-
+# with split method 
 with open("praactice.text" , "r") as f:
 		data = f.read()
-		print(data)
+		print(data) 
 
-# 		if(data.find %2 == 0):
-# 			print("even")
-# 		else:
-# 			print("odd")
+		nums = data.split(",")
+		print(nums)
 
-# (print(check_even))
+
+
+
+# without split method using for loops 
+
+# with open("praactice.text" , "r") as f:
+# 		data = f.read()
+# 		print(data)
+
+# 		num = ""
+# 		for i in range(len(data)):
+# 			if(data[i] == ","):
+# 				print(int(num)) 
+# 				num = ""
+# 			else:
+# 				num += data[i]
 
 
 
