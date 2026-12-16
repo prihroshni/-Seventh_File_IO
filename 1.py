@@ -1,13 +1,62 @@
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # --------------------------------- file containing numbers seperated by commmas , print  count of even numbers  
 
-# with split method 
+
+
+# with split method checking only even numbers 
+
+count = 0
 with open("praactice.text" , "r") as f:
 		data = f.read()
 		print(data) 
 
 		nums = data.split(",")
-		print(nums)
+		for val in nums:
+			if(int(val) % 2 == 0):
+				count += 1
+
+print(count)
+
+
+
+# with split method checking all numbers at once 
+
+# count = 0
+# with open("praactice.text" , "r") as f:
+# 		data = f.read()
+# 		print(data) 
+
+# 		nums = data.split(",")
+# 		for val in nums:
+# 			if(int(val) % 2 == 0):
+# 				print("even")
+# 			else:
+# 				print("odd")
+# 				count += 1
 
 
 
