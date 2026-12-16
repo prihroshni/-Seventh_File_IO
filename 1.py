@@ -1,3 +1,22 @@
+
+# --------------------------------- file containing numbers seperated by commmas , print  count of even numbers  
+
+
+
+def check_even():
+	with open("praactice.text" , "r") as f:
+		data = f.read()
+		if(data.find %2 == 0):
+			print("even")
+		else:
+			print("odd")
+
+(print(check_even))
+
+
+
+
+
 # --------------------------------- finding word in x number of line 
 
 
@@ -14,22 +33,22 @@
 # check_word()
 
 
-def check_line():
-	a = " way"
-	data = True
-	line_no = 1
-	with open("praactice.text" , "r") as f:
-		while data:
-			data = f.readline()
-			if(a in data):
-				print(line_no)
-				return
-			line_no += 1
+# def check_line():
+# 	a = " way"
+# 	data = True
+# 	line_no = 1
+# 	with open("praactice.text" , "r") as f:
+# 		while data:
+# 			data = f.readline()
+# 			if(a in data):
+# 				print(line_no)
+# 				return
+# 			line_no += 1
 
-	return -1
+# 	return -1
 
 
-check_line()
+# check_line()
 
 
 
