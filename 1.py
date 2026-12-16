@@ -29,7 +29,7 @@ def check_line():
 	return -1
 
 
-check_line()
+print(check_line())
 
 
 
