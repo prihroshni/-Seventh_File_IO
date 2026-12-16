@@ -80,8 +80,8 @@
 
 
 # --------------------------------- finding word in x number of line 
-
-def check_word():
+#43
+def check_word():  #checking word in whole file 
 	a = "way"
 	with open("praactice.text" , "r" ) as f:
 		data = f.read()
@@ -92,7 +92,7 @@ def check_word():
 
 check_word()
 
-def check_line():
+def check_line():    #checking in one line only 
 	a = " way"
 	data = True
 	line_no = 1
